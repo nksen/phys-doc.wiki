@@ -8,5 +8,5 @@ Due to the structure of the document, it is possible to refer to labelled items 
 _Be aware that labels MUST NOT contain numbers._
 
 
-## M``athematics
+## Mathematics
 The preferred environments for inline and out-of-line math are `\( ... \)` and `\[ ... \]` respectively. Labelled equations should use the `\begin{equation}` or `\begin{align}` environments. Individual labels in the align environment can be suppressed using the `\nonumber` command next to the lines for which the label should be suppressed. Where possible the `physics` package commands should be used. Documentation for this package can be found [here](https://mirror.hmc.edu/ctan/macros/latex/contrib/physics/physics.pdf).
