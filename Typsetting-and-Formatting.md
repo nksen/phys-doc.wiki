@@ -1,0 +1,7 @@
+The majority of typesetting and formatting is handled by the parent documents, however here I will detail a few minor formatting pointers.  
+
+* Chapter titles should use capitalisation appropriately, for example "Properties of Matter". However, (sub)sections should _only_ capitalise the first letter.  
+
+* If a particular word is to be emphasised, the `\emph{}` command should be used rather than `\textit{}`- which should be reserved for specifically italic text. If chapters are referred to by title, they should be written using the 'teletype' `\texttt{}` command. Also, `\textbf{}` should be used for software names/programming languages.  
+
+*
