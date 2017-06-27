@@ -9,4 +9,4 @@ The majority of typesetting and formatting is handled by the parent documents, h
 for inverted commas rather than 
      ' ... '
 (the same applies for quotation marks - 
-     `` ... ''
+     `` ... '').
