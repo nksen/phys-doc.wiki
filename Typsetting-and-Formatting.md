@@ -5,8 +5,8 @@ The majority of typesetting and formatting is handled by the parent documents, h
 * If a particular word is to be emphasised, the `\emph{}` command should be used rather than `\textit{}`- which should be reserved for specifically italic text. If chapters are referred to by title, they should be written using the 'teletype' `\texttt{}` command. Also, `\textbf{}` should be used for software names/programming languages.  
 
 * Care should be taken in LaTeX to use
-    ` ... '
+     ` ... '
 for inverted commas rather than 
-    ' ... '
+     ' ... '
 (the same applies for quotation marks - 
-    `` ... ''
+     `` ... ''
