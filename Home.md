@@ -12,3 +12,5 @@ This wiki aims to outline key style and structure elements that should be used w
 
 3. [[File-structure|file-structure]]
 
+4. [[Typesetting and Formatting|typsetting]]
+
