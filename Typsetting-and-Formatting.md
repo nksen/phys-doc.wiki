@@ -16,3 +16,5 @@ for inverted commas rather than
 * For calligraphic (curly) font symbols (e.g Mach number, Lagrangian, Finesse), the `\mathcal{}` command should be used.
 
 * In inline math mode, the `\flatfrac{}` command should be used for fractions rather than simply `/`.
+
+* Any mathematical quantities that are expressed in the text should be written in inline math mode e.g "`force, \(F\)`" as the font is automatically adjusted.
